@@ -1,0 +1,30 @@
+{
+  "updated_at": "Initial seed — auto-updates every 6 hours via GitHub Actions",
+  "count": 3,
+  "items": [
+    {
+      "id": "seed-1",
+      "title": "Tip: Add concurrency cancel-in-progress to cut duplicate GitHub Actions minutes",
+      "url": "https://docs.github.com/en/actions/using-jobs/using-concurrency",
+      "points": 0,
+      "comments": 0,
+      "created_at": ""
+    },
+    {
+      "id": "seed-2",
+      "title": "Tip: Always declare explicit permissions: contents: read at top of every workflow",
+      "url": "https://docs.github.com/en/actions/security-guides/automatic-token-authentication",
+      "points": 0,
+      "comments": 0,
+      "created_at": ""
+    },
+    {
+      "id": "seed-3",
+      "title": "Tip: Set timeout-minutes on jobs so stuck runners never burn hours of quota",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idtimeout-minutes",
+      "points": 0,
+      "comments": 0,
+      "created_at": ""
+    }
+  ]
+}

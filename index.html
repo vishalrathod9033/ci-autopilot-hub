@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CI-Autopilot Hub — Instant GitHub Actions Auditor & Fixer</title>
+  <meta name="description" content="Free instant GitHub Actions YAML auditor & auto-fixer. Detect missing concurrency, token risks, missing timeouts, and outdated actions in 1 second." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #243044;
+      --text: #e6ecf5;
+      --muted: #93a4bd;
+      --accent: #38bdf8;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 60px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 28px; }
+    h1 { margin: 0; font-size: 1.75rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 6px 0 0; font-size: 0.95rem; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; background: #162235; color: var(--accent); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 820px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    textarea, pre {
+      width: 100%;
+      min-height: 260px;
+      background: #080c13;
+      color: #dbeafe;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.84rem;
+      overflow: auto;
+      white-space: pre;
+      margin: 0;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    button, .btn {
+      cursor: pointer;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary { background: var(--accent); color: #06131f; }
+    .btn-ghost { background: #1b2538; color: var(--text); border: 1px solid var(--border); }
+    .btn-buy { background: var(--ok); color: #052016; }
+    ul.findings { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+    ul.findings li {
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #0c1320;
+      border-left: 3px solid var(--warn);
+      font-size: 0.88rem;
+    }
+    ul.findings li.ok { border-left-color: var(--ok); }
+    ul.findings li.danger { border-left-color: var(--danger); }
+    .feed-list { display: grid; gap: 10px; margin-top: 12px; }
+    .feed-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px;
+      background: #0c1320;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .feed-item:hover { border-color: var(--accent); }
+    .feed-meta { color: var(--muted); font-size: 0.78rem; white-space: nowrap; }
+    .cta-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, #0f1c2e, #122820);
+      border: 1px solid #26483e;
+    }
+    footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="badge">Runs 100% Free &amp; Auto-Updated 24/7</span>
+        <h1>CI-Autopilot Hub</h1>
+        <p class="sub">Paste any <code>.github/workflows/*.yml</code> file — find cost &amp; security bugs and get fixed YAML instantly.</p>
+      </div>
+      <!-- REPLACE href BELOW WITH YOUR GUMROAD / LEMONSQUEEZY CHECKOUT LINK -->
+      <a class="btn btn-buy" id="buyLink" href="https://gumroad.com" target="_blank" rel="noopener">Get Full Pro Pack ($29)</a>
+    </header>
+
+    <div class="grid grid-2">
+      <section class="card">
+        <strong>1. Paste Workflow YAML</strong>
+        <p class="sub" style="margin-bottom:10px">Processed 100% locally in your browser. Zero code leaves your device.</p>
+        <textarea id="yamlInput" spellcheck="false">name: CI Build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci && npm test</textarea>
+        <div class="actions">
+          <button class="btn-primary" id="runAuditBtn">Audit &amp; Auto-Fix</button>
+          <button class="btn-ghost" id="copyFixedBtn">Copy Fixed YAML</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <strong>2. Fixed YAML Output</strong>
+        <p class="sub" style="margin-bottom:10px">Ready to drop straight into <code>.github/workflows/</code></p>
+        <pre id="yamlOutput">Click "Audit &amp; Auto-Fix" to generate your patched workflow.</pre>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:20px">
+      <strong>3. Issues Detected &amp; Auto-Patched</strong>
+      <ul class="findings" id="findingsList">
+        <li class="ok">Ready — click "Audit &amp; Auto-Fix" above to inspect your workflow.</li>
+      </ul>
+    </section>
+
+    <section class="card cta-box" style="margin-top:20px">
+      <div>
+        <strong>Need Full Repo Protection?</strong>
+        <p class="sub" style="margin:4px 0 0">Unlock 10+ production YAML templates (Node, Python, Go, Docker), Gitleaks secret blocker, and CLI auto-patcher.</p>
+      </div>
+      <a class="btn btn-buy" href="https://gumroad.com" target="_blank" rel="noopener">Unlock Pro Kit ($29 One-Time)</a>
+    </section>
+
+    <section class="card" style="margin-top:20px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <strong>Live GitHub Actions &amp; CI Pulse</strong>
+        <span class="badge" id="feedUpdated">Auto-updates every 6h</span>
+      </div>
+      <div class="feed-list" id="feedList">
+        <p class="sub">Loading latest CI discussions...</p>
+      </div>
+    </section>
+
+    <footer>CI-Autopilot Hub — Powered 24/7 by GitHub Pages &amp; GitHub Actions.</footer>
+  </div>
+
+  <script>
+    function auditAndFix(raw) {
+      const findings = [];
+      let text = raw.replace(/\r\n/g, "\n").trim() + "\n";
+
+      if (!/^permissions\s*:/m.test(text)) {
+        findings.push({ level: "warn", msg: "Missing top-level permissions: added least-privilege `permissions: contents: read`." });
+        text = "permissions:\n  contents: read\n\n" + text;
+      }
+      if (!/^concurrency\s*:/m.test(text)) {
+        findings.push({ level: "warn", msg: "Missing concurrency: added auto-cancel block to stop duplicate runs from burning CI minutes." });
+        text = "concurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\n\n" + text;
+      }
+      if (/\bpull_request_target\b/.test(text)) {
+        findings.push({ level: "danger", msg: "HIGH RISK: `pull_request_target` detected — review carefully to prevent fork/prompt-injection exploits." });
+      }
+      if (/runs-on\s*:/.test(text) && !/timeout-minutes\s*:/.test(text)) {
+        findings.push({ level: "warn", msg: "Missing timeout-minutes: added `timeout-minutes: 15` to cap stuck runner bills." });
+        text = text.replace(/(runs-on\s*:\s*[^\n]+)/, "$1\n    timeout-minutes: 15");
+      }
+      if (/actions\/checkout@v[123]\b/.test(text)) {
+        findings.push({ level: "warn", msg: "Outdated actions/checkout detected: upgraded to `@v4`." });
+        text = text.replace(/actions\/checkout@v[123]\b/g, "actions/checkout@v4");
+      }
+      if (/actions\/setup-node@/.test(text) && !/cache\s*:/.test(text)) {
+        findings.push({ level: "warn", msg: "Tip: Add `cache: 'npm'` under `setup-node` `with:` to speed up installs." });
+      }
+      if (/actions\/setup-python@/.test(text) && !/cache\s*:/.test(text)) {
+        findings.push({ level: "warn", msg: "Tip: Add `cache: 'pip'` under `setup-python` `with:` to speed up installs." });
+      }
+      if (findings.length === 0) {
+        findings.push({ level: "ok", msg: "Clean: no common cost or permission issues found." });
+      }
+      return { text, findings };
+    }
+
+    function runAudit() {
+      const input = document.getElementById("yamlInput").value;
+      const result = auditAndFix(input);
+      document.getElementById("yamlOutput").textContent = result.text;
+      const ul = document.getElementById("findingsList");
+      ul.innerHTML = "";
+      result.findings.forEach(f => {
+        const li = document.createElement("li");
+        li.className = f.level;
+        li.textContent = f.msg;
+        ul.appendChild(li);
+      });
+    }
+
+    document.getElementById("runAuditBtn").addEventListener("click", runAudit);
+    document.getElementById("copyFixedBtn").addEventListener("click", async () => {
+      const txt = document.getElementById("yamlOutput").textContent;
+      try {
+        await navigator.clipboard.writeText(txt);
+        document.getElementById("copyFixedBtn").textContent = "Copied!";
+        setTimeout(() => document.getElementById("copyFixedBtn").textContent = "Copy Fixed YAML", 1500);
+      } catch {
+        alert("Select the output box and copy manually.");
+      }
+    });
+
+    async function loadFeed() {
+      try {
+        const res = await fetch("./data/live_feed.json", { cache: "no-store" });
+        const data = await res.json();
+        document.getElementById("feedUpdated").textContent = "Updated: " + (data.updated_at || "Auto");
+        const container = document.getElementById("feedList");
+        container.innerHTML = "";
+        (data.items || []).slice(0, 10).forEach(item => {
+          const a = document.createElement("a");
+          a.className = "feed-item";
+          a.href = item.url;
+          a.target = "_blank";
+          a.rel = "noopener";
+          const title = document.createElement("span");
+          title.textContent = item.title;
+          const meta = document.createElement("span");
+          meta.className = "feed-meta";
+          meta.textContent = item.points ? `${item.points} pts` : "Live";
+          a.appendChild(title);
+          a.appendChild(meta);
+          container.appendChild(a);
+        });
+      } catch {
+        document.getElementById("feedList").innerHTML = "<p class='sub'>Live feed updates automatically once hosted on GitHub Pages.</p>";
+      }
+    }
+
+    runAudit();
+    loadFeed();
+  </script>
+</body>
+</html>
