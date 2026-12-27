@@ -1,30 +1,150 @@
 {
-  "updated_at": "Initial seed — auto-updates every 6 hours via GitHub Actions",
-  "count": 3,
+  "updated_at": "2026-12-27 10:50 UTC",
+  "count": 18,
   "items": [
     {
-      "id": "seed-1",
-      "title": "Tip: Add concurrency cancel-in-progress to cut duplicate GitHub Actions minutes",
-      "url": "https://docs.github.com/en/actions/using-jobs/using-concurrency",
-      "points": 0,
+      "id": "51063921",
+      "title": "Show HN: Tidy Unpack \u2013 A lightweight 7-Zip companion for smarter extraction",
+      "url": "https://github.com/du33169/tidy-unpack",
+      "points": 2,
       "comments": 0,
-      "created_at": ""
+      "created_at": "2026-12-26T17:33:12Z"
     },
     {
-      "id": "seed-2",
-      "title": "Tip: Always declare explicit permissions: contents: read at top of every workflow",
-      "url": "https://docs.github.com/en/actions/security-guides/automatic-token-authentication",
-      "points": 0,
+      "id": "50532610",
+      "title": "Show HN: Codemany \u2013 Run GitHub Actions on Your Mac/Linux. 3x Faster, Save $$$$",
+      "url": "https://news.ycombinator.com/item?id=50532610",
+      "points": 3,
       "comments": 0,
-      "created_at": ""
+      "created_at": "2026-11-17T15:22:53Z"
     },
     {
-      "id": "seed-3",
-      "title": "Tip: Set timeout-minutes on jobs so stuck runners never burn hours of quota",
-      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idtimeout-minutes",
-      "points": 0,
+      "id": "50409020",
+      "title": "Show HN: Sentient, Your Coding Agent Shouldn't Be a Black Box",
+      "url": "https://nosaka.ai/sentient/",
+      "points": 2,
       "comments": 0,
-      "created_at": ""
+      "created_at": "2026-11-07T23:26:26Z"
+    },
+    {
+      "id": "50176908",
+      "title": "Launch HN: Alter (YC S25) \u2013 Access control for multi-user agents",
+      "url": "https://alterauth.com/",
+      "points": 69,
+      "comments": 63,
+      "created_at": "2026-10-21T06:42:12Z"
+    },
+    {
+      "id": "50166699",
+      "title": "Show HN: PatchWave - Add static analysis and automerge to Dependabot",
+      "url": "https://patchwave.ai/",
+      "points": 10,
+      "comments": 0,
+      "created_at": "2026-10-20T14:08:09Z"
+    },
+    {
+      "id": "49834098",
+      "title": "Show HN: Critic \u2013 Review code with the agent that wrote it",
+      "url": "https://www.critic.run/",
+      "points": 9,
+      "comments": 4,
+      "created_at": "2026-09-24T17:35:28Z"
+    },
+    {
+      "id": "49123983",
+      "title": "Show HN: Spryly \u2013 Track outdated dependencies across every repo and registry",
+      "url": "https://spryly.io",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-07-31T14:55:36Z"
+    },
+    {
+      "id": "49023427",
+      "title": "Show HN: OneCLI \u2013 OSS credential gateway that keeps secrets out of AI agents",
+      "url": "https://github.com/onecli/onecli",
+      "points": 110,
+      "comments": 32,
+      "created_at": "2026-07-23T15:42:40Z"
+    },
+    {
+      "id": "48359478",
+      "title": "Show HN: DepsGuard \u2013 One command to harden NPM/pnpm/yarn/bun/uv configs",
+      "url": "https://github.com/arnica/depsguard",
+      "points": 40,
+      "comments": 7,
+      "created_at": "2026-06-01T16:58:52Z"
+    },
+    {
+      "id": "48308148",
+      "title": "Show HN: AG2B \u2013 Run the agent loop in the browser, expose your tools via WebMCP",
+      "url": "https://ag2b.ai/docs",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-05-28T12:44:45Z"
+    },
+    {
+      "id": "48192415",
+      "title": "Show HN: Updatecli \u2013 A Declarative Update Policy Engine",
+      "url": "https://news.ycombinator.com/item?id=48192415",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-05-19T12:27:22Z"
+    },
+    {
+      "id": "47765161",
+      "title": "Show HN: DollhouseMCP 2.0, open-source MCP composable AI building blocks",
+      "url": "https://dollhousemcp.com/",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-04-14T13:05:32Z"
+    },
+    {
+      "id": "47762851",
+      "title": "Show HN: A stateful UI runtime for reactive web apps in Go",
+      "url": "https://github.com/doors-dev/doors",
+      "points": 14,
+      "comments": 4,
+      "created_at": "2026-04-14T08:28:16Z"
+    },
+    {
+      "id": "47600678",
+      "title": "Show HN: A personal AI kernel where other agents ask permission for your data",
+      "url": "https://github.com/rajmohanutopai/dina",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-04-01T13:35:50Z"
+    },
+    {
+      "id": "46695541",
+      "title": "Can we stop using `^` in `package.json`",
+      "url": "https://news.ycombinator.com/item?id=46695541",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-01-20T18:10:35Z"
+    },
+    {
+      "id": "46542480",
+      "title": "Show HN: Wozz \u2013 open-source Kubernetes cost linter and cluster auditor",
+      "url": "https://news.ycombinator.com/item?id=46542480",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-01-08T15:56:56Z"
+    },
+    {
+      "id": "45997568",
+      "title": "Ask HN: How do you prioritize dependency updates?",
+      "url": "https://news.ycombinator.com/item?id=45997568",
+      "points": 3,
+      "comments": 5,
+      "created_at": "2025-11-20T20:53:48Z"
+    },
+    {
+      "id": "41502453",
+      "title": "Show HN: GitOps Template for Kubernetes",
+      "url": "https://github.com/glasskube/gitops-template/",
+      "points": 86,
+      "comments": 35,
+      "created_at": "2024-09-10T16:18:36Z"
     }
   ]
 }
