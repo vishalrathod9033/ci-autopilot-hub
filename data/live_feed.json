@@ -1,28 +1,12 @@
 {
-  "updated_at": "2027-01-01 05:50 UTC",
+  "updated_at": "2027-01-01 14:40 UTC",
   "count": 18,
   "items": [
-    {
-      "id": "51123226",
-      "title": "Show HN: SandroDB my own toy relational database written in Rust",
-      "url": "https://sandrodb.thyago.dev",
-      "points": 1,
-      "comments": 0,
-      "created_at": "2026-12-30T19:41:55Z"
-    },
-    {
-      "id": "51119965",
-      "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
-      "url": "https://github.com/basecommit/partingclouds",
-      "points": 1,
-      "comments": 0,
-      "created_at": "2026-12-30T15:27:08Z"
-    },
     {
       "id": "51086381",
       "title": "Show HN: Charter \u2013 open-source AI agents builder, alternative to Dify",
       "url": "https://charterhq.io/",
-      "points": 7,
+      "points": 9,
       "comments": 0,
       "created_at": "2026-12-28T12:20:41Z"
     },
@@ -145,6 +129,22 @@
       "points": 2,
       "comments": 1,
       "created_at": "2026-01-08T15:56:56Z"
+    },
+    {
+      "id": "45997568",
+      "title": "Ask HN: How do you prioritize dependency updates?",
+      "url": "https://news.ycombinator.com/item?id=45997568",
+      "points": 3,
+      "comments": 5,
+      "created_at": "2025-11-20T20:53:48Z"
+    },
+    {
+      "id": "41502453",
+      "title": "Show HN: GitOps Template for Kubernetes",
+      "url": "https://github.com/glasskube/gitops-template/",
+      "points": 86,
+      "comments": 35,
+      "created_at": "2024-09-10T16:18:36Z"
     }
   ]
 }
