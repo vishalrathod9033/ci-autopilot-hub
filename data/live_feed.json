@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02 05:17 UTC",
-  "count": 13,
+  "updated_at": "2027-01-02 13:13 UTC",
+  "count": 18,
   "items": [
     {
       "id": "51086381",
       "title": "Show HN: Charter \u2013 open-source AI agents builder, alternative to Dify",
       "url": "https://charterhq.io/",
-      "points": 9,
+      "points": 10,
       "comments": 0,
       "created_at": "2026-12-28T12:20:41Z"
     },
@@ -51,6 +51,14 @@
       "created_at": "2026-09-24T17:35:28Z"
     },
     {
+      "id": "49123983",
+      "title": "Show HN: Spryly \u2013 Track outdated dependencies across every repo and registry",
+      "url": "https://spryly.io",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-07-31T14:55:36Z"
+    },
+    {
       "id": "49023427",
       "title": "Show HN: OneCLI \u2013 OSS credential gateway that keeps secrets out of AI agents",
       "url": "https://github.com/onecli/onecli",
@@ -59,12 +67,28 @@
       "created_at": "2026-07-23T15:42:40Z"
     },
     {
+      "id": "48359478",
+      "title": "Show HN: DepsGuard \u2013 One command to harden NPM/pnpm/yarn/bun/uv configs",
+      "url": "https://github.com/arnica/depsguard",
+      "points": 40,
+      "comments": 7,
+      "created_at": "2026-06-01T16:58:52Z"
+    },
+    {
       "id": "48308148",
       "title": "Show HN: AG2B \u2013 Run the agent loop in the browser, expose your tools via WebMCP",
       "url": "https://ag2b.ai/docs",
       "points": 2,
       "comments": 0,
       "created_at": "2026-05-28T12:44:45Z"
+    },
+    {
+      "id": "48192415",
+      "title": "Show HN: Updatecli \u2013 A Declarative Update Policy Engine",
+      "url": "https://news.ycombinator.com/item?id=48192415",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-05-19T12:27:22Z"
     },
     {
       "id": "47765161",
@@ -91,12 +115,28 @@
       "created_at": "2026-04-01T13:35:50Z"
     },
     {
+      "id": "46695541",
+      "title": "Can we stop using `^` in `package.json`",
+      "url": "https://news.ycombinator.com/item?id=46695541",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-01-20T18:10:35Z"
+    },
+    {
       "id": "46542480",
       "title": "Show HN: Wozz \u2013 open-source Kubernetes cost linter and cluster auditor",
       "url": "https://news.ycombinator.com/item?id=46542480",
       "points": 2,
       "comments": 1,
       "created_at": "2026-01-08T15:56:56Z"
+    },
+    {
+      "id": "45997568",
+      "title": "Ask HN: How do you prioritize dependency updates?",
+      "url": "https://news.ycombinator.com/item?id=45997568",
+      "points": 3,
+      "comments": 5,
+      "created_at": "2025-11-20T20:53:48Z"
     },
     {
       "id": "41502453",
